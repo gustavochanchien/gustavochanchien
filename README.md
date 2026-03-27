@@ -1,16 +1,74 @@
-## Hi there 👋
+# 💻 Gustavo's Portfolio
 
-<!--
-**gustavochanchien/gustavochanchien** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my github! Here I document notable projects spanning full-stack web development, geospatial data visualization, creative coding, Python data science, and embedded hardware.
 
-Here are some ideas to get you started:
+## 📚 Table of Contents
+- [Full-Stack Web Applications](#full-stack-web-applications)
+- [Mapping & Civic Data](#mapping--civic-data)
+- [Creative Coding & Simulations](#creative-coding--simulations)
+- [Python & Data Science](#python--data-science)
+- [IoT & Hardware](#iot--hardware)
+- [Browser Extensions](#browser-extensions)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+***
+
+# 🌐 Full-Stack Web Applications
+
+| Project | Tools | Description |
+|---|---|---|
+| 📋 [Pregunton](https://pregunton.space) | Vue 3, Vite, Vue Router, Firebase, Firestore, Chart.js, Vitest | SaaS community engagement survey platform with multi-language support, role-based access control, conditional logic, field worker portals, and real-time analytics. |
+| 🤝 [Engage for Equity](https://engageforequitysurvey.web.app) | Vue 3, Vite, Firebase, Firestore, Cloud Functions, Google OAuth, Chart.js | Production survey platform deployed for a real client (Engage for Equity) with Google OAuth authentication, multi-language surveys, and comprehensive reporting. |
+| 🏛️ [Candidate Tracker](https://github.com/gustavochanchien/candidate-tracker) | Node.js, Express, Firebase, Cloud Functions, Firestore, MapLibre GL, LegiScan API, Open States API | Full-stack app for tracking NM state legislators, their sponsored bills, legislative activity by topic, and biographical data — with an interactive map and web scraping pipeline. |
+| 🐕 [Adopt Dogs](https://github.com/gustavochanchien/adopt-dogs) | Node.js, Express, React 18, 24PetConnect API, Nominatim Geocoding API | Swipe-style dog adoption app for Albuquerque Animal Welfare shelters with swipe interactions, breed matching, and a Node.js proxy server for API integration. |
+
+***
+
+# 🗺️ Mapping & Civic Data
+
+| Project | Tools | Description |
+|---|---|---|
+| 🚨 [Crime Dashboard](https://github.com/gustavochanchien/crime-dashboard) | JavaScript, Leaflet, Leaflet Heat, Chart.js, ArcGIS REST API | Albuquerque 911 incidents dashboard with time sliders, call-type filters, and three rendering modes — dot map, heatmap, and ZIP code choropleth — sourced from CABQ Open Data. |
+| 🏛️ [NM Politics Transparency Portal](https://github.com/gustavochanchien/nm-politics-transparency-portal) | Python, Pandas, Requests, ijson, D3.js, D3-Sankey, PapaParse | End-to-end ETL pipeline and browser-based Sankey visualization aggregating NM campaign finance, lobbying registries, and federal election data from multiple government APIs. |
+| 🛣️ [Pathfinding Experiment](https://github.com/gustavochanchien/pathfinding-experiment) | JavaScript, MapLibre GL, OpenStreetMap, Overpass API | Live traffic simulation across Albuquerque's road network comparing pathfinding algorithms (A*, Dijkstra, greedy best-first, BFS, DFS) with real OSM road data and congestion dynamics. |
+| 🎈 [Box Simulator](https://github.com/gustavochanchien/box-simulator) | JavaScript, MapLibre GL, HTML5 Canvas, WebGL | 3D wind and balloon physics sandbox over Albuquerque with procedural multi-layer wind fields, particle rendering, terrain extrusion, and interactive view presets. |
+
+***
+
+# 🎨 Creative Coding & Simulations
+
+| Project | Tools | Description |
+|---|---|---|
+| 🎈 [Balloon Simulator](https://github.com/gustavochanchien/balloon-simulator) | Three.js, MediaPipe Vision, WebGL, Canvas | Hot air balloon swarm simulator with instanced 3D rendering, physics-based buoyancy and wind, and optional hand/pose tracking via webcam using MediaPipe. |
+| 🎈 [Balloon Envelope Designer](https://github.com/gustavochanchien/balloon-envelope-designer) | React 18, Three.js, React Three Fiber, React Three Drei, Tailwind CSS | Interactive 3D design tool for hot air balloon envelopes — adjust geometry parameters and preview the result in real-time with orbit controls and realistic shading. |
+| 🐦 [BoidAI](https://github.com/gustavochanchien/boidAI) | Vanilla JavaScript, HTML5 Canvas, Neural Networks, Genetic Algorithms | Emergent swarm intelligence visualization using boid flocking rules combined with neural network brains evolved through genetic algorithms on an interactive canvas. |
+| 💡 [Projector Show](https://github.com/gustavochanchien/projector-show) | Vanilla JavaScript, Canvas API, Web Audio API | Real-time light show visualizer with 30+ animated presets, BPM controls, and microphone-reactive beat detection — designed for live projection. |
+| 🖥️ [XP Desktop](https://github.com/gustavochanchien/xp-desktop) | Vanilla JavaScript, Canvas API, Drag-and-Drop API, localStorage | Interactive creative portfolio styled as a Windows XP desktop with draggable icons, a functional start menu, taskbar with real-time weather, and launchable app windows — built entirely in vanilla JS. |
+
+
+***
+
+# 🐍 Python & Data Science
+
+| Project | Area | Tools | Description |
+|---|---|---|---|
+| 🗺️ [NM Alcohol Crash Data](https://github.com/gustavochanchien/nm-2023-alcohol-crash-data) | Computer Vision, GIS | Python, Jupyter Notebook, OpenCV, NumPy, GeoPandas, Shapely, Scikit-learn, Matplotlib | Extracts crash locations from static government map images using OpenCV feature detection, applies ground control point georeferencing, and exports results as GeoJSON. |
+| 🏛️ [NM Politics Transparency Portal](https://github.com/gustavochanchien/nm-politics-transparency-portal) | Python, Pandas, Requests, ijson, D3.js, D3-Sankey, PapaParse | End-to-end ETL pipeline and browser-based Sankey visualization aggregating NM campaign finance, lobbying registries, and federal election data from multiple government APIs. |
+
+
+***
+
+# 🔧 IoT & Hardware
+
+| Project | Tools | Description |
+|---|---|---|
+| 📡 [ESP32 Basic Telemetry](https://github.com/gustavochanchien/ESP32_Basic_Telemetry-main) | C++, Arduino, ESP32, I2C, DHT11, MPL3115A2, MLX90614, SSD1306 OLED, Adafruit Libraries | Embedded telemetry system for RC hot air balloons. The ESP32 reads temperature, humidity, pressure, and altitude from multiple sensors and serves a real-time web dashboard with flight timer and estimated lift calculations over WiFi. |
+| 🌱 [IoT Hydroponic Monitor](https://github.com/gustavochanchien/iot-hydroponic-monitor) | JavaScript, MQTT.js, Firebase Hosting | Browser-based monitoring dashboard for hydroponic growing setups, receiving real-time sensor readings over MQTT and displaying water quality metrics. |
+
+***
+
+# 🔌 Browser Extensions
+
+| Project | Tools | Description |
+|---|---|---|
+| 🌙 [True Dark Mode Extension](https://github.com/gustavochanchien/true-dark-mode-extension) | JavaScript, Chrome Extension API (Manifest V3), CSS | Chrome extension that applies professional VSCode-style dark themes to any website using semantic color mapping. Features 10 built-in themes (Monokai Pro, Dracula, Nord Deep, etc.), auto-apply mode, and fully local execution with no remote code. |
+| 🪟 [Footer Visual Window Organizer](https://github.com/gustavochanchien/footer-visual-window-organizer) | JavaScript, Chrome Extension API (Manifest V3), Sharp | Chrome extension that assigns a distinct color to each browser window, making it easy to visually identify and switch between multiple open windows at a glance. |
