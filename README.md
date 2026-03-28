@@ -2,6 +2,8 @@
 
 Welcome to my github! Here I document notable projects spanning full-stack web development, geospatial data visualization, creative coding, Python data science, and embedded hardware.
 
+You can also view a more interactive version of my portfolio here: [gustavochanchien.github.io](https://gustavochanchien.github.io/) 
+
 ## 📚 Table of Contents
 - [Full-Stack Web Applications](#full-stack-web-applications)
 - [Mapping & Civic Data](#mapping--civic-data)
