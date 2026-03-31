@@ -13,6 +13,7 @@ You can also view a more interactive version of my portfolio here: [gustavochanc
 - [Browser Extensions](#browser-extensions)
 
 ***
+https://github.com/gustavochanchien/family-whatsapp-bot/blob/main/README.md
 
 # 🌐 Full-Stack Web Applications
 
@@ -20,6 +21,7 @@ You can also view a more interactive version of my portfolio here: [gustavochanc
 |---|---|---|
 | 📋 [Pregunton](https://pregunton.space) | Vue 3, Vite, Vue Router, Firebase, Firestore, Chart.js, Vitest | SaaS community engagement survey platform with multi-language support, role-based access control, conditional logic, field worker portals, and real-time analytics. |
 | 🤝 [Engage for Equity](https://engageforequitysurvey.web.app) | Vue 3, Vite, Firebase, Firestore, Cloud Functions, Google OAuth, Chart.js | Production survey platform deployed for a real client (Engage for Equity) with Google OAuth authentication, multi-language surveys, and comprehensive reporting. |
+| 📆 [AI WhatsApp Agent Family Planner](https://medium.com/p/40d5b5e83e99?postPublishedType=initial) | Gemini API, PicoClaw, Google Cloud Virtual Machines, Whatsapp Web API | Technical guide to building an autonomous, budget-friendly WhatsApp bot that uses Gemini AI and PicoClaw to automatically parse family group chat messages and sync events directly to a shared Google Calendar. |
 | 🏛️ [Candidate Tracker](https://legislatorlookup.web.app/bills) | Node.js, Express, Firebase, Cloud Functions, Firestore, MapLibre GL, LegiScan API, Open States API | Full-stack app for tracking NM state legislators, their sponsored bills, legislative activity by topic, and biographical data — with an interactive map and web scraping pipeline. |
 | 🐕 [Adopt Dogs](https://github.com/gustavochanchien/dog-finder) | Coming Soon (web scraped data needs clearance) Node.js, Express, React 18, 24PetConnect API, Nominatim Geocoding API | Swipe-style dog adoption app for Albuquerque Animal Welfare shelters with swipe interactions, breed matching, and a Node.js proxy server for API integration.  |
 
