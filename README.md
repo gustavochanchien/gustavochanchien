@@ -27,17 +27,6 @@ You can also view a more interactive version of my portfolio here: [gustavochanc
 
 ***
 
-# 🗺️ Mapping & Civic Data
-
-| Project | Tools | Description |
-|---|---|---|
-| 🚨 [Crime Dashboard](https://github.com/gustavochanchien/abq-crime-dashboard) | JavaScript, Leaflet, Leaflet Heat, Chart.js, ArcGIS REST API | Albuquerque 911 incidents dashboard with time sliders, call-type filters, and three rendering modes — dot map, heatmap, and ZIP code choropleth — sourced from CABQ Open Data. |
-| 🏛️ [NM Politics Transparency Portal](https://legislatorlookup.web.app/finance) | Python, Pandas, Requests, ijson, D3.js, D3-Sankey, PapaParse | End-to-end ETL pipeline and browser-based Sankey visualization aggregating NM campaign finance, lobbying registries, and federal election data from multiple government APIs. |
-| 🛣️ [Pathfinding Experiment](https://github.com/gustavochanchien/pathfinding-experiment) | JavaScript, MapLibre GL, OpenStreetMap, Overpass API | Live traffic simulation across Albuquerque's road network comparing pathfinding algorithms (A*, Dijkstra, greedy best-first, BFS, DFS) with real OSM road data and congestion dynamics. |
-| 🎈 [Box Simulator](https://github.com/gustavochanchien/albuquerque-box-game) | JavaScript, MapLibre GL, HTML5 Canvas, WebGL | 3D wind and balloon physics sandbox over Albuquerque with procedural multi-layer wind fields, particle rendering, terrain extrusion, and interactive view presets. |
-
-***
-
 # 🐍 Python & Data Science
 
 | Project | Area | Tools | Description |
@@ -45,6 +34,17 @@ You can also view a more interactive version of my portfolio here: [gustavochanc
 | 🏛️ [NM Politics Transparency Portal](https://legislatorlookup.web.app/finance) | Political Finance, Network Analysis | Python, Pandas, Requests, ijson, D3.js, D3-Sankey, PapaParse | Quantifies and maps money flows across New Mexico's political networks — aggregating campaign contributions, expenditures, and lobbying registrations from 2016–2026 across thousands of donors, committees, candidates, and lobbyists. Processes 1.3+ GB from three government APIs (NM CFIS, OpenFEC, Senate LDA) to surface donor-to-candidate relationships and lobbying influence through interactive Sankey and force-directed network visualizations. |
 | 🏥 Case Studies in ML Class Project: Provider Shortage Analysis | Machine Learning, Healthcare Policy | Python, Pandas, scikit-learn, Random Forest, Census Bureau API, seaborn, matplotlib | Graduate ML research project investigating whether state-level financial policies — Medicaid reimbursement rates and malpractice liability risk — predict specialist physician density across six specialties (Psychiatry, Family Medicine, OBGYN, Pediatrics, Orthopedics, Dermatology) at the ZIP-code level using multi-source government datasets (CMS NPPES, NPDB, KFF, CDC PLACES). |
 | 🗺️ [NM Alcohol Crash Data](https://github.com/gustavochanchien/nm-2023-alcohol-crash-data) | Computer Vision, GIS | Python, Jupyter Notebook, OpenCV, NumPy, GeoPandas, Shapely, Scikit-learn, Matplotlib | Extracts crash locations from static government map images using OpenCV feature detection, applies ground control point georeferencing, and exports results as GeoJSON. |
+| 🦠 [Outbreak Simulator](https://gustavochanchien.github.io/outbreak-simulator/) | JavaScript, Canvas API | Browser-based SEIRD epidemiology simulator with adjustable β/γ/μ parameters, vaccination and mutation dynamics, live R₀/Rₜ tracking, timeline scrubbing, and 10 disease scenario presets — runs entirely client-side with CSV export. |
+
+*** 
+
+# 🗺️ Mapping & Civic Data
+
+| Project | Tools | Description |
+|---|---|---|
+| 🚨 [Crime Dashboard](https://github.com/gustavochanchien/abq-crime-dashboard) | JavaScript, Leaflet, Leaflet Heat, Chart.js, ArcGIS REST API | Albuquerque 911 incidents dashboard with time sliders, call-type filters, and three rendering modes — dot map, heatmap, and ZIP code choropleth — sourced from CABQ Open Data. |
+| 🏛️ [NM Politics Transparency Portal](https://legislatorlookup.web.app/finance) | Python, Pandas, Requests, ijson, D3.js, D3-Sankey, PapaParse | End-to-end ETL pipeline and browser-based Sankey visualization aggregating NM campaign finance, lobbying registries, and federal election data from multiple government APIs. |
+| 🛣️ [Pathfinding Experiment](https://github.com/gustavochanchien/pathfinding-experiment) | JavaScript, MapLibre GL, OpenStreetMap, Overpass API | Live traffic simulation across Albuquerque's road network comparing pathfinding algorithms (A*, Dijkstra, greedy best-first, BFS, DFS) with real OSM road data and congestion dynamics. |
 
 ***
 
@@ -67,14 +67,13 @@ You can also view a more interactive version of my portfolio here: [gustavochanc
 
 ***
 
-# 🎨 Creative Coding & Simulations
+# 🎨 Creative Coding & Fun Projects
 
 | Project | Tools | Description |
 |---|---|---|
+| 🎈 [Box Simulator](https://github.com/gustavochanchien/albuquerque-box-game) | JavaScript, MapLibre GL, HTML5 Canvas, WebGL | 3D wind and balloon physics sandbox over Albuquerque with procedural multi-layer wind fields, particle rendering, terrain extrusion, and interactive view presets. |
 | 🎈 [Balloon Simulator](https://github.com/gustavochanchien/balloon-simulator) | Three.js, MediaPipe Vision, WebGL, Canvas | Hot air balloon swarm simulator with instanced 3D rendering, physics-based buoyancy and wind, and optional hand/pose tracking via webcam using MediaPipe. |
 | 🐦 [BoidAI](https://github.com/gustavochanchien/boidAI) | Vanilla JavaScript, HTML5 Canvas, Neural Networks, Genetic Algorithms | Emergent swarm intelligence visualization using boid flocking rules combined with neural network brains evolved through genetic algorithms on an interactive canvas. |
 | 💡 [Projector Show](https://github.com/gustavochanchien/projector-light-show) | Vanilla JavaScript, Canvas API, Web Audio API | Real-time light show visualizer with 30+ animated presets, BPM controls, and microphone-reactive beat detection — designed for live projection. |
 | 🖥️ [XP Desktop](https://github.com/gustavochanchien/xp-desktop) | Vanilla JavaScript, Canvas API, Drag-and-Drop API, localStorage | Interactive creative portfolio styled as a Windows XP desktop with draggable icons, a functional start menu, taskbar with real-time weather, and launchable app windows — built entirely in vanilla JS. |
 | 🫀 [ECG & Vectorcardiogram Simulator](https://gustavochanchien.github.io/ecg-vector-simulator/) | JavaScript, HTML5 Canvas, Canvas API | Interactive 12-lead ECG and vectorcardiogram simulator that derives all leads from a shared synthetic 3D cardiac vector, with 15+ rhythm and morphology presets (AFib, LBBB, STEMI, VT, Long QT, etc.) for teaching cardiac arrhythmias. |
-| 🦠 [Outbreak Simulator](https://gustavochanchien.github.io/outbreak-simulator/) | JavaScript, Canvas API | Browser-based SEIRD epidemiology simulator with adjustable β/γ/μ parameters, vaccination and mutation dynamics, live R₀/Rₜ tracking, timeline scrubbing, and 10 disease scenario presets — runs entirely client-side with CSV export. |
-
