@@ -1,6 +1,6 @@
-# 💻 Gustavo's Portfolio
+# 💻 Gustavo Chanchien — Portfolio
 
-Welcome to my github! Here I document notable projects spanning full-stack web development, geospatial data visualization, creative coding, Python data science, and embedded hardware.
+Welcome to my GitHub! I'm **Gustavo Chanchien** — here I document notable projects spanning full-stack web development, geospatial data visualization, creative coding, Python data science, and embedded hardware.
 
 You can also view a more interactive version of my portfolio here: [gustavochanchien.github.io](https://gustavochanchien.github.io/) 
 
@@ -10,7 +10,7 @@ You can also view a more interactive version of my portfolio here: [gustavochanc
 - [Python & Data Science](#python--data-science)
 - [IoT & Hardware](#iot--hardware)
 - [Extensions](#extensions)
-- [Creative Coding & Simulations](#creative-coding--simulations)
+- [Creative Coding & Fun Projects](#-creative-coding--fun-projects)
 
 ***
 
@@ -52,6 +52,7 @@ You can also view a more interactive version of my portfolio here: [gustavochanc
 
 | Project | Tools | Description |
 |---|---|---|
+| 📟 [CrossDeck](https://github.com/gustavochanchien/CrossDeck) ([Web Studio](https://gustavochanchien.github.io/CrossDeck/)) | C++, ESP32-C3/S3, WebAssembly (wasm3), ESP-NOW, PlatformIO, PWA | Open-source pocket E-Ink OS for Xteink & ESP32 e-readers featuring flagship EPUB reading, native Anki flashcards, a 14-day weather dashboard, sandboxed WebAssembly apps, ESP-NOW P2P games, and an offline Companion PWA — engineered to run inside 400 KB SRAM. |
 | 📡 [ESP32 Basic Telemetry](https://github.com/gustavochanchien/ESP32_Basic_Telemetry) | C++, Arduino, ESP32, I2C, DHT11, MPL3115A2, MLX90614, SSD1306 OLED, Adafruit Libraries | Embedded telemetry system for RC hot air balloons. The ESP32 reads temperature, humidity, pressure, and altitude from multiple sensors and serves a real-time web dashboard with flight timer and estimated lift calculations over WiFi. |
 | 🌱 [IoT Hydroponic Monitor](https://github.com/gustavochanchien/iot-hydroponic-monitor) | JavaScript, MQTT.js, Firebase Hosting | Browser-based monitoring dashboard for hydroponic growing setups, receiving real-time sensor readings over MQTT and displaying water quality metrics. |
 
